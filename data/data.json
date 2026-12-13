@@ -247,6 +247,7 @@
 "mare": {"functions": [{"function": "Aspect=Imp", "rule": "combination of the auxiliary and the infinitive form of the main verb", "deficient": "", "example": "dunki ɣaebī o dušmane daṛakko tiningaṭī [mare] .", "exampleen": "As if it were threatening an enemy out of sight.", "comment": ""}], "status": "documented", "lastchanged": "2025-12-17-16-43-28", "lastchanger": "rahonalab"}
 },
 "brx": {
+"था": {"functions": [{"function": "Aspect=Dur", "rule": "Main verb with the suffix -bai, followed by the auxiliary; means keep on doing", "deficient": "", "example": "जेब्लाबो गोबां रेलिफोर जाबाय [थायो]।", "exampleen": "A lot of rallies happen all the time.", "comment": ""}], "status": "documented", "lastchanged": "2026-12-13-18-43-53", "lastchanger": "dhrubajgayary-blip"},
 "दं": {"functions": [{"function": "Aspect=Prosp", "rule": "Main verb in the infinitive form with -gasinw, followed by the auxiliary; also a converb in -nanwi followed by the auxiliary (resultative state)", "deficient": "", "example": "दा इसोरनि अन्नायाव गाहाम जागासिनो [दं]।", "exampleen": "Now (he is) recovering well by God's grace.", "comment": ""}], "status": "documented", "lastchanged": "2026-12-13-18-38-37", "lastchanger": "dhrubajgayary-blip"}
 },
 "bxr": {
