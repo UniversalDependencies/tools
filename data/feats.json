@@ -717,6 +717,9 @@
 "VerbForm": {"type": "universal", "doc": "global", "permitted": 1, "errors": [], "uvalues": ["Conv", "Fin", "Inf"], "lvalues": [], "unused_uvalues": ["Gdv", "Ger", "Part", "Sup", "Vnoun"], "unused_lvalues": [], "evalues": [], "byupos": {"AUX": {"Conv": 1, "Fin": 1, "Inf": 1}, "VERB": {"Conv": 1, "Fin": 1, "Inf": 1}}, "lastchanged": "2025-12-17-16-25-49", "lastchanger": "rahonalab"},
 "Voice": {"type": "universal", "doc": "global", "permitted": 1, "errors": [], "uvalues": ["Cau", "Pass"], "lvalues": [], "unused_uvalues": ["Act", "Antip", "Bfoc", "Dir", "Inv", "Lfoc", "Mid", "Rcp"], "unused_lvalues": [], "evalues": [], "byupos": {"AUX": {"Cau": 1, "Pass": 1}, "VERB": {"Cau": 1, "Pass": 1}}, "lastchanged": "2025-12-17-15-49-44", "lastchanger": "rahonalab"}
 },
+"brx": {
+
+},
 "bxr": {
 "Abbr": {"type": "universal", "doc": "global", "permitted": 1, "errors": [], "uvalues": ["Yes"], "lvalues": [], "unused_uvalues": [], "unused_lvalues": [], "evalues": [], "byupos": {}},
 "Aspect": {"type": "universal", "doc": "global", "permitted": 1, "errors": [], "uvalues": ["Hab", "Imp", "Perf", "Prog"], "lvalues": [], "unused_uvalues": ["Iter", "Prosp"], "unused_lvalues": [], "evalues": [], "byupos": {"AUX": {"Imp": 7, "Perf": 4, "Prog": 3}, "VERB": {"Hab": 21, "Imp": 42, "Perf": 34, "Prog": 9}}},
