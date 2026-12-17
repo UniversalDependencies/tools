@@ -1102,7 +1102,8 @@
 "nebūti": {"functions": [{"function": "Voice=Pass", "rule": "negation and verb to be", "deficient": "", "example": "Vaikai [nėra] pasiruošę", "exampleen": "The kids are not ready/prepared", "comment": ""}], "status": "documented", "lastchanged": "2026-10-25-16-16-14", "lastchanger": "Fornatson"}
 },
 "ltg": {
-"byut": {"functions": [{"function": "cop.AUX", "rule": "combination of the copula and a nonverbal predicate", "deficient": "", "example": "Voi Igvasu [ir] lela vaļsts?", "exampleen": "Is Igvasu a big country?", "comment": ""}], "status": "documented", "lastchanged": "2024-03-28-14-46-39", "lastchanger": "lauma"}
+"byut": {"functions": [{"function": "cop.AUX", "rule": "combination of the copula and a nonverbal predicate", "deficient": "", "example": "Voi Igvasu [ir] lela vaļsts?", "exampleen": "Is Igvasu a big country?", "comment": ""}], "status": "documented", "lastchanged": "2024-03-28-14-46-39", "lastchanger": "lauma"},
+"tikt": {"functions": [{"function": "Voice=Pass", "rule": "combination of the auxiliary and a past passive participle of the main verb", "deficient": "", "example": "Viestule [tyka] pīguoduota vakar.", "exampleen": "Letter was delivered yesterday.", "comment": ""}], "status": "documented", "lastchanged": "2026-12-17-18-34-24", "lastchanger": "lauma"}
 },
 "lus": {
 "nii": {"functions": [{"function": "cop.AUX", "rule": "combination of the copula and a nonverbal predicate", "deficient": "", "example": "Ka aar¹ a¹ [nii].", "exampleen": "It is my hen.", "comment": "Chhangte, 1989"}], "status": "documented", "lastchanged": "2020-11-08-12-24-15", "lastchanger": "dan-zeman"}
