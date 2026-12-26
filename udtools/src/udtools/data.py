@@ -311,7 +311,7 @@ class Data:
             msg += f"The following {len(sorted_case_markers)} enhanced relations are currently permitted in language [{lcode}]:\n"
             msg += ', '.join(sorted_case_markers) + "\n"
             msg += "See https://quest.ms.mff.cuni.cz/udvalidator/cgi-bin/unidep/langspec/specify_edeprel.pl for details.\n"
-        self._explanation_deprel[lcode] = msg
+        self._explanation_edeprel[lcode] = msg
         return msg
 
     def explain_aux(self, lcode):
