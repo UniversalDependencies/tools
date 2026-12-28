@@ -1576,6 +1576,7 @@
 "VerbType": {"type": "local", "values": ["Cop"], "errors": []}
 },
 "pi": {
+"Bahuvrihi": {"type": "local", "values": [], "errors": ["No examples found under value 'Yes'."]},
 "Voice": {"type": "universal", "values": [], "errors": ["Unrecognized level 3 heading '### <span id=\"fins\">Finite Verbs</span>'.", "Unrecognized level 3 heading '### <span id=\"parts\">Participles</span>'.", "Unrecognized level 3 heading '### <span id=\"nonfins\">Infinitives and Absolutives</span>'."]}
 },
 "pl": {
