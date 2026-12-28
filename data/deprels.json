@@ -9761,7 +9761,7 @@
 "list": {"type": "universal", "doc": "global", "permitted": 1, "errors": []},
 "mark": {"type": "universal", "doc": "global", "permitted": 1, "errors": []},
 "nmod": {"type": "universal", "doc": "global", "permitted": 1, "errors": []},
-"nmod:bahuv": {"type": "local", "doc": "local", "permitted": 0, "errors": []},
+"nmod:bahuv": {"type": "local", "doc": "local", "permitted": 1, "errors": [], "lastchanged": "2026-12-28-21-38-06", "lastchanger": "khemarato"},
 "nsubj": {"type": "universal", "doc": "global", "permitted": 1, "errors": []},
 "nsubj:pass": {"type": "global", "doc": "global", "permitted": 1, "errors": [], "lastchanged": "2026-07-27-12-07-44", "lastchanger": "chiaweilinunil"},
 "nummod": {"type": "universal", "doc": "global", "permitted": 1, "errors": []},
