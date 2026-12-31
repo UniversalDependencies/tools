@@ -9768,6 +9768,7 @@
 "obl": {"type": "universal", "doc": "global", "permitted": 1, "errors": []},
 "obl:agent": {"type": "local", "doc": "local", "permitted": 1, "errors": [], "lastchanged": "2026-07-27-12-06-53", "lastchanger": "chiaweilinunil"},
 "obl:goal": {"type": "local", "doc": "local", "permitted": 1, "errors": [], "lastchanged": "2026-08-30-13-39-14", "lastchanger": "khemarato"},
+"obl:lmod": {"type": "global", "doc": "global", "permitted": 1, "errors": [], "lastchanged": "2026-12-31-12-53-00", "lastchanger": "khemarato"},
 "obl:manner": {"type": "local", "doc": "local", "permitted": 0, "errors": []},
 "orphan": {"type": "universal", "doc": "global", "permitted": 1, "errors": []},
 "parataxis": {"type": "universal", "doc": "global", "permitted": 1, "errors": []},
